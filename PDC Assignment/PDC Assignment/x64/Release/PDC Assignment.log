@@ -1,0 +1,9 @@
+﻿  compare.cpp
+  lp.cpp
+  simplex.cpp
+  tableau.cpp
+  Generating code
+  Previous IPDB not found, fall back to full compilation.
+  All 1736 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  Finished generating code
+  PDC Assignment.vcxproj -> C:\Users\ThisPc\Desktop\PDC Assignment\x64\Release\PDC Assignment.exe
